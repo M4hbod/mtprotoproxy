@@ -1,0 +1,15 @@
+PORT = 2443
+
+USERS = {
+    "user1": "00000000000000000000000000000000",
+}
+
+MODES = {
+    "classic": False,
+    "secure": True,
+    "tls": True
+}
+
+TLS_DOMAIN = "www.cloudflare.com"
+
+USE_MIDDLE_PROXY = False

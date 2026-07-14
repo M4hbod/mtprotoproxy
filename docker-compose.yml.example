@@ -1,0 +1,8 @@
+services:
+  mtprotoproxy:
+    image: ghcr.io/m4hbod/mtprotoproxy:latest
+    container_name: mtprotoproxy
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./config.py:/home/tgproxy/config.py:ro
